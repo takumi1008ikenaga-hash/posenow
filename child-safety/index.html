@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index, follow">
+<title>POSE NOW! 子どもの安全基準 / Child Safety Standards</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+  /* Layout: one readable column; a red brand band on top (like the app), the policy below on a calm paper ground. */
+  :root {
+    --brand-a: #FC7151; --brand-b: #FC1D5A; --sun: #FFD54A;
+    --bg: #FFF8F6; --card: #FFFFFF; --fg: #2A1A1C; --muted: #6E5A5D; --line: #F1DAD6; --accent: #E0284F;
+    --font-display: 'Inter Tight', 'Zen Kaku Gothic New', system-ui, sans-serif;
+    --font-body: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #1A1012; --card: #241719; --fg: #F6ECEC; --muted: #C2A9AD; --line: #3B2629; --accent: #FF6B86; color-scheme: dark } }
+  :root[data-theme="dark"] { --bg: #1A1012; --card: #241719; --fg: #F6ECEC; --muted: #C2A9AD; --line: #3B2629; --accent: #FF6B86; color-scheme: dark }
+
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.8; }
+  .hero {
+    margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+    padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2rem;
+    background: linear-gradient(180deg, var(--brand-a), var(--brand-b)); color: #fff;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .brand { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; letter-spacing: .14em; }
+  .brand b { color: var(--sun); }
+  h1 { font-family: var(--font-body); font-weight: 700; font-size: clamp(1.6rem, 5vw, 2.1rem); line-height: 1.3; margin: .5rem 0 .25rem; text-wrap: balance; }
+  .meta { opacity: .9; font-size: .9rem; }
+  .lang { display: flex; gap: .5rem; margin-top: 1.25rem; flex-wrap: wrap; }
+  .lang a { color: #fff; text-decoration: none; font-weight: 700; font-size: .85rem; padding: .35rem .9rem; border: 2px solid rgba(255,255,255,.7); border-radius: 999px; }
+  .lang a:hover, .lang a:focus-visible { background: rgba(255,255,255,.18); outline: none; }
+  main { padding-block: 2rem 3rem; display: grid; gap: 2.5rem; }
+  .doc { display: grid; gap: 1rem; }
+  .doc > h2 { font-size: 1.25rem; margin: 0; padding-bottom: .4rem; border-bottom: 2px solid var(--line); }
+  .intro { color: var(--muted); margin: 0; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.25rem; }
+  section h3 { margin: 0 0 .35rem; font-size: 1.05rem; color: var(--accent); }
+  section p, section ul { margin: 0; }
+  section ul { padding-left: 1.2rem; }
+  section li + li { margin-top: .15rem; }
+  .note { font-size: .85rem; color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">POSE <b>NOW!</b></div>
+    <h1>子どもの安全基準</h1>
+    <div class="meta">最終更新：2026年12月25日</div>
+    <nav class="lang" aria-label="Language">
+      <a href="#ja">日本語</a>
+      <a href="#en">English</a>
+      <a href="../">プライバシーポリシー</a>
+      <a href="../terms/">利用規約</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc" id="ja" lang="ja">
+    <h2>日本語</h2>
+    <p class="intro">POSE NOW!（以下「本アプリ」）は、子どもの性的虐待・搾取（CSAE）を一切認めません。本アプリで守っている基準は次のとおりです。</p>
+    <section>
+      <h3>1. 禁止しているもの</h3>
+      <ul>
+        <li>子どもの性的虐待のコンテンツ（CSAM）の投稿・共有</li>
+        <li>子どもを性的に扱う写真・動画・メッセージ</li>
+        <li>子どもへのグルーミング（性的な目的で近づくこと）や、子どもを危険にさらす行為</li>
+      </ul>
+      <p>これらは利用規約で禁止しており、見つけしだい削除し、アカウントを停止します。</p>
+    </section>
+    <section>
+      <h3>2. 利用できる年齢</h3>
+      <p>本アプリは13歳以上を対象としています。</p>
+    </section>
+    <section>
+      <h3>3. 通報とブロック</h3>
+      <ul>
+        <li>投稿やチャットのメッセージは、アプリ内からいつでも通報できます。</li>
+        <li>通報が一定数集まった投稿は自動で非表示になります。</li>
+        <li>ほかのユーザーをブロックすると、お互いの投稿が見えなくなります。</li>
+      </ul>
+    </section>
+    <section>
+      <h3>4. 対応</h3>
+      <ul>
+        <li>通報を受けたコンテンツは確認し、違反があれば削除してアカウントを停止します。</li>
+        <li>CSAM を確認した場合は、法令に従って関係機関（警察など）に報告します。</li>
+      </ul>
+    </section>
+    <section>
+      <h3>窓口</h3>
+      <p>子どもの安全に関するお問い合わせ・通報：<a href="mailto:posenow.official@gmail.com">posenow.official@gmail.com</a></p>
+    </section>
+  </article>
+
+  <article class="doc" id="en" lang="en">
+    <h2>English</h2>
+    <p class="intro">POSE NOW! (the "App") has zero tolerance for child sexual abuse and exploitation (CSAE). These are the standards we follow.</p>
+    <section>
+      <h3>1. What is prohibited</h3>
+      <ul>
+        <li>Posting or sharing child sexual abuse material (CSAM)</li>
+        <li>Photos, videos or messages that sexualize minors</li>
+        <li>Grooming minors or any behavior that puts children at risk</li>
+      </ul>
+      <p>These are prohibited by our Terms. We remove such content as soon as we find it and suspend the account.</p>
+    </section>
+    <section><h3>2. Age</h3><p>The App is intended for users aged 13 and over.</p></section>
+    <section>
+      <h3>3. Reporting and blocking</h3>
+      <ul>
+        <li>You can report any post or chat message from inside the App.</li>
+        <li>Posts that receive enough reports are hidden automatically.</li>
+        <li>Blocking a user hides each other's posts.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>4. Enforcement</h3>
+      <ul>
+        <li>We review reported content, remove anything that breaks these standards, and suspend the account.</li>
+        <li>When we find CSAM, we report it to the relevant authorities as required by law.</li>
+      </ul>
+    </section>
+    <section><h3>Contact</h3><p>Child safety contact: <a href="mailto:posenow.official@gmail.com">posenow.official@gmail.com</a></p></section>
+    <p class="note">Last updated: December 25, 2026</p>
+  </article>
+</main>
+</body>
+</html>
